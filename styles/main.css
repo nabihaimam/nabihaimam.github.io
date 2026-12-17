@@ -1,0 +1,326 @@
+body{
+    background-color: #cccccc;
+    font-family: "Outfit", sans-serif;
+    color: #000000;
+    font-size: 16px;
+}
+
+#container{
+    background-color: #ffffff;
+    width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  #container h1{
+    color: #ffffff;
+    font-family: "Climate Crisis", sans-serif;
+    letter-spacing: 2px; /* Adds space between the letters */
+    line-height: 1.4;    /* Increases vertical space if it wraps */
+}
+
+
+
+
+#header{
+    background-color: #7accf1;
+    text-align: center;
+    padding: 3rem 1rem;
+    flex: 1 0 100%
+}
+
+#nav {
+    background-color: #7accf1;
+    color: #000000;
+    width: 1200px;
+    margin: 0 auto 20px auto;
+    padding: 1rem 30px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.nav-logo {
+    position: absolute;
+    left: 30px;
+}
+
+.nav-logo img {
+    height: 36px; /* Adjust to match your mockup size */
+    width: auto;
+    display: block;
+}
+
+#nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+#nav ul li a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+#form {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    position: absolute;
+    right: 30px;
+}
+
+#query {
+    padding: 6px 12px;
+    border: 1px solid #005eff;
+    border-radius: 20px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+    outline: none;
+    background-color: #ffffff;
+}
+
+#query:focus {
+    border-color: #000986;
+}
+
+#form button {
+    padding: 6px 14px;
+    background-color: #040083;
+    color: #ffffff;
+    border: none;
+    border-radius: 20px;
+    font-family: 'Outfit', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#form button:hover {
+    background-color: #444444;
+}
+
+
+
+#container h1{
+    color: #ffffff;
+    font-family: "Climate Crisis", sans-serif;
+}
+
+#main{
+    background-color: #ffffff;
+    flex: 1 1 800px;
+    padding: 0 40px; /* Adds breathing room on left and right */
+    box-sizing: border-box;
+}
+
+.intro-buttons {
+    display: flex;
+    justify-content: center; /* Centers the buttons horizontally */
+    gap: 20px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.intro-buttons .btn {
+    display: inline-block;
+    background-color: #7accf1; /* Matches your theme blue */
+    color: #ffffff;
+    padding: 12px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    border-radius: 4px; /* Change to 20px if you want rounded pill buttons */
+    transition: background-color 0.2s ease;
+}
+
+.intro-buttons .btn:hover {
+    background-color: #59b5e0; /* Slightly darker blue when hovered */
+}
+
+
+.about-img {
+  flex: 1;
+  min-width: 280px;
+}
+
+.about-img img {
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  object-fit: cover; /* Ensures your photo fills the box neatly without stretching */
+  display: block;
+}
+
+.about-row {
+  display: flex;
+  gap: 24px;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+.about-col {
+  flex: 1;
+  min-width: 280px;
+  background-color: #79c9ec;
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 260px;
+  box-sizing: border-box;
+}
+
+.about-col h2 {
+  margin: 0 0 36px 0;
+  font-size: 1.60rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 1.25;
+}
+
+.about-text p {
+  margin: 0 0 4px 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+
+.portfolio-item p {
+  margin-top: 14px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+} 
+
+
+.portfolio-row {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  margin-bottom: 40px;
+}
+
+
+.portfolio-item {
+  flex: 1;
+  min-width: 280px;
+  box-sizing: border-box;
+}
+
+.portfolio-item img {
+  width: 100%;
+  height: 240px;          /* Sets a consistent height for all cards */
+  object-fit: cover;      /* Crops the images neatly so they fill the box without stretching */
+  display: block;
+  border-radius: 4px;     /* Optional: gives the corners a subtle clean curve */
+}
+
+.contact-section {
+    width: 100%;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.contact-section {
+  width: 100%;
+  box-sizing: border-box;
+  /* Remove padding here */
+}
+
+
+.contact-section h2 {
+  margin-bottom: 20px;
+}
+
+.contact-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Creates 2 equal columns */
+  gap: 24px 40px; /* 24px vertical gap between rows, 40px horizontal gap */
+}
+
+#footer{
+    width: 100%;
+    margin-top: 40px;
+    padding: 20px 0; /* Keep top/bottom padding, remove side padding */
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+/* media query to check for tablet screens 800 px or smaller*/
+
+@media (max-width: 800px){
+  body{
+    background-color: #333333;
+  }
+
+  header{
+    height: 100px;
+    background-image: url(../images/header_image_md.jpg);
+  }
+
+  
+ul{
+  justify-content: end;
+}
+
+
+  a:link, a:visited{
+    padding: 10px 20px 10px 20px;
+    margin-right: 20px;
+  }
+
+  main{
+    flex: 1 1 60%;
+  }
+
+  aside{
+    flex: 1 1 40%;
+  }
+}
+
+/* media query for mobile screens 600px or smaller */
+@media (max-width: 600px){
+
+
+
+  body{
+    background-color: yellowgreen;
+  }
+
+  header{
+    flex: none;
+    height: 50px;
+    background-image: url(../images/header_image_md.jpg);
+  }
+
+  .container{
+    flex-direction: column;
+  }
+
+  ul{
+    flex-direction: column;
+    /* display: none; */
+  }
+
+   a:link, a:visited{
+    margin-bottom: 10px;
+    text-align: center;
+  }
+
+  footer{
+    text-align: center; 
+  }
+
+}
+    
